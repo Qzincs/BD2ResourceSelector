@@ -1,6 +1,8 @@
 # BD2 Resource Selector
 
-让 Brown Dust II 在同一客户端中同时使用独立客户端的立绘与动画以及谷歌版客户端的完整配音的 BepInEx 插件。
+[插件发布页](https://bd2.qzink.me)
+
+让《棕色尘埃 2》在同一客户端中同时使用独立客户端的立绘与动画以及谷歌版客户端的完整配音的 BepInEx 插件。
 
 ## 安装
 
@@ -8,7 +10,7 @@
 2. 从 [Release](https://github.com/Qzincs/BD2ResourceSelector/releases) 下载最新的插件 ZIP 包，解压到同一个游戏目录。
 3. 启动游戏即可自动生效。
 
-如果电脑上同时装了两个 PC 客户端，需要把插件安装到你实际启动的那个客户端目录中。
+**如果电脑中同时安装了 Google 版和独立版两个 PC 客户端，插件目录相互独立，请安装到你实际启动的那个客户端根目录中。**
 
 ## 卸载
 
@@ -32,4 +34,12 @@ BepInEx/plugins/BD2ResourceSelector
 </Project>
 ```
 
-运行 `dotnet build -c Release` 即可构建。构建产物位于 `bin\Release\net472`，将DLL文件放入 `BepInEx/plugins/BD2ResourceSelector` 即可。
+运行 `dotnet build -c Release` 即可构建。构建产物位于 `bin\Release\net472`，将 DLL 文件放入 `BepInEx/plugins/BD2ResourceSelector` 即可。
+
+## 相关插件
+
+- **[BD2CutsceneViewer](https://github.com/Qzincs/BD2CutsceneViewer)**：搜索预览全服装技能动画，支持录制并导出 MP4。
+
+## 免责声明
+
+这是一个非官方的第三方插件，与《棕色尘埃 2》官方及发行商无任何关联。虽然插件仅作用于本地客户端表现、不修改任何游戏数值或网络通信，但使用第三方插件理论上仍存在违反游戏用户协议的风险，请自行评估并决定是否下载使用。
